@@ -417,17 +417,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 👥 Team
-
-**CellRoute Development Team**
-
-For questions or feedback:
-- 📧 Email: cellroute@example.com
-- 🐛 Issues: [GitHub Issues](https://github.com/yourusername/cellroute/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/yourusername/cellroute/discussions)
-
----
-
 ## 🙏 Acknowledgments
 
 - OpenStreetMap contributors for map data
