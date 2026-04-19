@@ -1,0 +1,15 @@
+# CellRoute - Module 1: Routing Engine
+# Python 3.8+
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# HTTP Client
+httpx==0.25.1
+
+# Polyline encoding/decoding
+polyline==2.0.0
+
+# CORS middleware (included in FastAPI)
+# Data validation (included in FastAPI via Pydantic)

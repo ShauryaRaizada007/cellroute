@@ -1,0 +1,18 @@
+# CellRoute - Module 2: Connectivity Layer
+# Python 3.8+
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Data Processing
+numpy==1.24.3
+pandas==2.0.3
+
+# Machine Learning
+xgboost==2.0.0
+scikit-learn==1.3.1
+scipy==1.11.3
+
+# Optional: Random Forest fallback (already in scikit-learn)
+# joblib==1.3.2  # For model persistence (included in scikit-learn)
